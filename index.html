@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; manifest-src 'self'; worker-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <link rel="manifest" id="manifesto" href="a.webmanifest" />
+    <link rel="icon" id="icone" type="image/png" href="a-192.png" />
+    <link rel="stylesheet" href="estilo.css" />
+    <script src="cedo.js"></script>
+    <title>Teste A</title>
+  </head>
+  <body>
+    <h1>Página de teste: <span id="nome">Teste A</span></h1>
+    <p class="nota">Página descartável. Não é o app. Não guarda nem envia nada.</p>
+
+    <h2>1. Conjunto escolhido</h2>
+    <p><img id="figura" src="a-192.png" alt="" width="72" height="72" /></p>
+    <p>
+      <button id="botao-a" type="button">Usar Teste A (azul)</button>
+      <button id="botao-b" type="button">Usar Teste B (laranja)</button>
+    </p>
+
+    <h2>2. Aviso</h2>
+    <p><button id="botao-aviso" type="button">Mostrar um aviso</button></p>
+    <p id="resultado-aviso" class="nota"></p>
+
+    <h2>3. O que esta página vê</h2>
+    <pre id="estado"></pre>
+
+    <script src="pagina.js"></script>
+  </body>
+</html>
