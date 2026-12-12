@@ -1,0 +1,16 @@
+{
+  "id": "/teste-nome-icone/",
+  "name": "Teste C",
+  "short_name": "Teste C",
+  "lang": "pt-BR",
+  "start_url": "https://qtv-dev.github.io/teste-nome-icone/",
+  "scope": "https://qtv-dev.github.io/teste-nome-icone/",
+  "display": "standalone",
+  "background_color": "#228b4a",
+  "theme_color": "#228b4a",
+  "icons": [
+    { "src": "https://qtv-dev.github.io/teste-nome-icone/c-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "https://qtv-dev.github.io/teste-nome-icone/c-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "https://qtv-dev.github.io/teste-nome-icone/c-mascara-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
