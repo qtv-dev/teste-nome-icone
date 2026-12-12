@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="robots" content="noindex, nofollow" />
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; manifest-src 'self'; worker-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; manifest-src 'self' https://cdn.jsdelivr.net; worker-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'" />
     <meta name="mobile-web-app-capable" content="yes" />
     <link rel="manifest" id="manifesto" href="a.webmanifest" />
     <link rel="icon" id="icone" type="image/png" href="a-192.png" />
@@ -21,6 +21,7 @@
     <p>
       <button id="botao-a" type="button">Usar Teste A (azul)</button>
       <button id="botao-b" type="button">Usar Teste B (laranja)</button>
+      <button id="botao-c" type="button">Usar Teste C (verde, manifesto vindo de OUTRO endereço)</button>
     </p>
 
     <h2>2. Aviso</h2>

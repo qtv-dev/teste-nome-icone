@@ -1,6 +1,6 @@
 ;(function () {
   var c = window.__conjunto || 'a'
-  var nome = c === 'b' ? 'Teste B' : 'Teste A'
+  var nome = 'Teste ' + c.toUpperCase()
   document.getElementById('nome').textContent = nome
   document.getElementById('figura').setAttribute('src', c + '-192.png')
   document.body.setAttribute('data-conjunto', c)
@@ -11,6 +11,7 @@
   }
   document.getElementById('botao-a').addEventListener('click', function () { escolher('a') })
   document.getElementById('botao-b').addEventListener('click', function () { escolher('b') })
+  document.getElementById('botao-c').addEventListener('click', function () { escolher('c') })
 
   var registro = null
   if ('serviceWorker' in navigator) {

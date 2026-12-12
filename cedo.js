@@ -2,10 +2,11 @@
 // troca o endereco do manifesto e o icone da aba ANTES de o navegador decidir o que instalar.
 ;(function () {
   try {
-    var c = window.localStorage.getItem('teste.conjunto') === 'b' ? 'b' : 'a'
-    document.getElementById('manifesto').setAttribute('href', c + '.webmanifest')
+    var g = window.localStorage.getItem('teste.conjunto')
+    var c = g === 'b' || g === 'c' ? g : 'a'
+    document.getElementById('manifesto').setAttribute('href', c === 'c' ? 'https://cdn.jsdelivr.net/gh/qtv-dev/teste-nome-icone@6f6458e4901d0bd562393be6f5ed846a7d5f538e/c.webmanifest' : c + '.webmanifest')
     document.getElementById('icone').setAttribute('href', c + '-192.png')
-    document.title = c === 'b' ? 'Teste B' : 'Teste A'
+    document.title = 'Teste ' + c.toUpperCase()
     window.__conjunto = c
   } catch {
     window.__conjunto = 'a'
